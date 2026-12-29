@@ -1,0 +1,9 @@
+{
+  "name": "wordpress-skills",
+  "version": "1.0.0",
+  "description": "Fix a broken WordPress site safely, and audit its SEO with evidence for every finding.",
+  "author": { "name": "MCP-G" },
+  "repository": "https://github.com/MCP-G/claude-wordpress-skills",
+  "license": "MIT",
+  "keywords": ["wordpress", "woocommerce", "seo", "troubleshooting"]
+}

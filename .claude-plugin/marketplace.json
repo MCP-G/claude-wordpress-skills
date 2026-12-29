@@ -1,0 +1,12 @@
+{
+  "name": "claude-wordpress-skills",
+  "description": "Skills for diagnosing and auditing WordPress and WooCommerce sites.",
+  "owner": { "name": "MCP-G" },
+  "plugins": [
+    {
+      "name": "wordpress-skills",
+      "source": "./plugins/wordpress-skills",
+      "description": "Fix a broken WordPress site safely, and audit its SEO with evidence for every finding."
+    }
+  ]
+}
